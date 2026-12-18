@@ -1,0 +1,3 @@
+[submodule "zmk-config-modular-keyboard"]
+	path = zmk-config-modular-keyboard
+	url = https://github.com/CreativeDragon1/zmk-config-modular-keyboard

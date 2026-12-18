@@ -34,6 +34,10 @@ Everything that gets soldered on is in [BOM.csv](BOM.csv)
 
 The model was designed in Onshape.
 
+- **Source CAD (Onshape):** https://cad.onshape.com/documents/7646f600f0d88dc4d63ae5ea/w/57e4ca50e79b50c210d4ec70/e/30d5f6095dafff389055a144
+- **Full assembly STEP** (case, plate, power button and the PCB with every component): [CAD/keyboard_full_assembly.step](CAD/keyboard_full_assembly.step)
+- **PCB only STEP** (exported from KiCad, with components): [CAD/pcb_assembly.step](CAD/pcb_assembly.step)
+
 - Case : 10 screw posts and has a gap of 7.5mm under the PCB, with a 1mm deep inset in the floor for the battery. The slots on the left and right are for the pogo connectors.
 - Plate: 1.5mm thick where the switches clip and thicker boders for you to insert magnets.
 - Power buttons: Small slider that attaches onto the tiny switch on the PCB
