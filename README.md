@@ -57,4 +57,4 @@ Since the magnets are sealed inside the model, print both parts standing up with
 
 # AI Declaration
 
-I used AI to help me double check my routing, help me in the creation of my BOM, and add mounting holes to my pcb. #
+I used AI to help me double check my routing, help me in the creation of my BOM, and add mounting holes to my pcb, and helping make the config files for the firmware, cuz honestly its beyond my understandings.
