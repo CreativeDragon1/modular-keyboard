@@ -1,50 +1,51 @@
-Part,Type,Qty,Unit price (USD),Total (USD),Link,Vendor,Notes,Spec,LCSC #
-Capacitor 100nF 0603,Part,100,0.0044,0.44,https://www.lcsc.com/product-detail/C14663.html,LCSC,"C1-C74, C82. 75 needed",CC0603KRX7R9BB104,C14663
-Capacitor 10uF 0603,Part,20,0.0101,0.20,https://www.lcsc.com/product-detail/C85713.html,LCSC,C75-C77. 3 needed,CL10A106MP8NNNC,C85713
-Capacitor 12pF 0402,Part,100,0.0019,0.19,https://www.lcsc.com/product-detail/C1547.html,LCSC,"C78, C79. 2 needed",0402CG120J500NT,C1547
-Capacitor 4.7uF 0603,Part,10,0.0136,0.14,https://www.lcsc.com/product-detail/C19666.html,LCSC,"C80, C81, C83. 3 needed",CL10A475KO8NNNC,C19666
-Diode 1N4148W,Part,100,0.0123,1.23,https://www.lcsc.com/product-detail/C81598.html,LCSC,D1-D74. 74 needed,1N4148W,C81598
-Schottky diode B5819W,Part,50,0.0180,0.90,https://www.lcsc.com/product-detail/C2943878.html,LCSC,D100. 1 needed,B5819W,C2943878
-RGB LED SK6812MINI-E,Part,75,0.0654,4.91,https://www.lcsc.com/product-detail/C5149201.html,LCSC,LED1-LED74. 74 needed,SK6812MINI-E,C5149201
-P-channel MOSFET DMG2305UX-7,Part,5,0.2063,1.03,https://www.lcsc.com/product-detail/C150470.html,LCSC,Q1. 1 needed,DMG2305UX-7,C150470
-P-channel MOSFET AO3401A,Part,5,0.0795,0.40,https://www.lcsc.com/product-detail/C15127.html,LCSC,"Q2, Q4. 2 needed",AO3401A,C15127
-N-channel MOSFET 2N7002,Part,50,0.0153,0.77,https://www.lcsc.com/product-detail/C8545.html,LCSC,Q3. 1 needed,2N7002,C8545
-Resistor 5.1k 0402,Part,100,0.0008,0.08,https://www.lcsc.com/product-detail/C25905.html,LCSC,"R1, R2. 2 needed",0402WGF5101TCE,C25905
-Resistor 27 ohm 0402,Part,100,0.0013,0.13,https://www.lcsc.com/product-detail/C25100.html,LCSC,"R3, R4. 2 needed",0402WGF270JTCE,C25100
-Resistor 3.3k 0402,Part,100,0.0010,0.10,https://www.lcsc.com/product-detail/C25890.html,LCSC,R5. 1 needed,0402WGF3301TCE,C25890
-Resistor 100k 0402,Part,100,0.0010,0.10,https://www.lcsc.com/product-detail/C25741.html,LCSC,R6-R8. 3 needed,0402WGF1003TCE,C25741
-Resistor 1M 0402,Part,100,0.0010,0.10,https://www.lcsc.com/product-detail/C26083.html,LCSC,"R10, R15. 2 needed",0402WGF1004TCE,C26083
-Resistor 2M 0402,Part,100,0.0010,0.10,https://www.lcsc.com/product-detail/C11512.html,LCSC,R9. 1 needed,0402WGF2004TCE,C11512
-Resistor 4.7k 0402,Part,100,0.0012,0.12,https://www.lcsc.com/product-detail/C25900.html,LCSC,"R11, R12. 2 needed",0402WGF4701TCE,C25900
-Resistor 10k 0402,Part,100,0.0010,0.10,https://www.lcsc.com/product-detail/C25744.html,LCSC,"R13, R14. 2 needed",0402WGF1002TCE,C25744
-USB-C connector,Part,20,0.0739,1.48,https://www.lcsc.com/product-detail/C2765186.html,LCSC,USB1. 1 needed,TYPE-C 16PIN 2MD(073),C2765186
-USB ESD protection,Part,5,0.1626,0.81,https://www.lcsc.com/product-detail/C7519.html,LCSC,U2. 1 needed,USBLC6-2SC6,C7519
-Battery charger chip,Part,1,0.7745,0.77,https://www.lcsc.com/product-detail/C424093.html,LCSC,U3,MCP73831T-2ACI/OT,C424093
-LED level shifter,Part,5,0.1614,0.81,https://www.lcsc.com/product-detail/C473338.html,LCSC,U4. 1 needed,SN74LV1T125DBVR,C473338
-Crystal 32.768kHz,Part,5,0.2014,1.01,https://www.lcsc.com/product-detail/C99010.html,LCSC,X1. 1 needed,Q13FC13500003,C99010
-Inductor 10uH 0603,Part,10,0.0441,0.44,https://www.lcsc.com/product-detail/C76798.html,LCSC,L1. 1 needed,MLZ1608M100WT000,C76798
-Battery connector (JST PH 2 pin),Part,10,0.0472,0.47,https://www.lcsc.com/product-detail/C54582899.html,LCSC,CN1. 1 needed,XY-S2B-PH-SM4-TB,C54582899
-Reset button,Part,10,0.0510,0.51,https://www.lcsc.com/product-detail/C720477.html,LCSC,SW100. 1 needed,TS-1088-AR02016,C720477
-Power switch,Part,10,0.0522,0.52,https://www.lcsc.com/product-detail/C431540.html,LCSC,SW101. 1 needed,MSK12C02,C431540
-Hot swap socket,Part,80,0.0463,3.70,https://www.lcsc.com/product-detail/C49352235.html,LCSC,SW1-SW74. 74 needed,CPG151101S11-2,C49352235
-LCSC shipping,Shipping,1,2.14,2.14,,LCSC,,Global Direct Standard Line,
-LCSC discount,Tax or fee,1,-0.46,-0.46,,LCSC,,Merchandise discount,
-nRF52840 Bluetooth module,Part,1,10.33,10.33,https://www.aliexpress.com/item/1005008876246660.html,AliExpress,U1,Raytac MDBT50Q-1MV2,
-LiPo battery 2000mAh,Part,1,9.15,9.15,https://www.aliexpress.com/item/1005011878454097.html,AliExpress,Connects to CN1,"505060, 3.7V, JST PH 2.0mm plug",
-Magnets 3x3mm round,Part,2,1.49,2.98,https://www.aliexpress.com/item/1005012009608730.html,AliExpress,"24 in the keyboard, 8 for add-on modules. 32 needed",20 pcs per pack,
-Pogo pin connector pair,Part,2,3.75,7.50,https://www.aliexpress.com/item/1005006531774076.html,AliExpress,"J1, J2. Connects add-on modules","5 pin, 2.54mm pitch, male + female, ears, 150mm wires",
-Heat-set inserts M2,Part,1,1.39,1.39,https://www.aliexpress.com/item/1005003582355741.html,AliExpress,Case screw posts. 10 needed,"OD 3.5mm, length 4mm, 50 pcs per pack",
-Screws M2 x 6mm,Part,1,0.97,0.97,https://www.aliexpress.com/item/1005008709978631.html,AliExpress,Hold the PCB to the case. 10 needed,"Pan head, 50 pcs per pack",
-Flux and desoldering braid,Part,1,2.95,2.95,https://www.aliexpress.com/item/1005013630931989.html,AliExpress,Tool,"NC-559 no-clean, 10cc",
-Solder paste,Part,1,1.97,1.97,https://www.aliexpress.com/item/1005008077374863.html,AliExpress,Tool. For the pads under U1,"MECHANIC XGSP30, Sn63/Pb37, 183C",
-AliExpress shipping,Shipping,1,1.60,1.60,,AliExpress,,,
-AliExpress discount,Tax or fee,1,-0.80,-0.80,,AliExpress,,Extra discounts,
-Custom PCB,PCB,1,30.20,30.20,https://jlcpcb.com,JLCPCB,Includes 8.30 shipping. Files in Manufacturing/gerbers.zip,"2 layer bare board, 5 pcs",
-MX switches,Part,10,1.166,11.66,https://mobile.yangkeduo.com/goods.html?goods_id=436804490516,Pinduoduo,SW1-SW74. 74 needed,"Gateron Yellow Pro, 10 pcs per pack",
-Keycap set,Part,1,3.52,3.52,https://mobile.yangkeduo.com/goods.html?goods_id=699785284523,Pinduoduo,,"PBT, OEM profile, side-printed, misty blue",
-"Stabilizer set, screw-in",Part,1,5.03,5.03,https://mobile.yangkeduo.com/goods.html?goods_id=432897837379,Pinduoduo,S1-S5,"4x 2u + 1x 6.25u, lubricated",
-Solder wire,Part,1,4.42,4.42,https://mobile.yangkeduo.com/goods.html?goods_id=702783406254,Pinduoduo,Tool,"Kaina C1, rosin core, 0.6mm, 100g",
-Hot air station,Part,1,11.02,11.02,https://mobile.yangkeduo.com/goods.html?goods_id=680668478685,Pinduoduo,Tool,"858D+, hot air only, 3 nozzles",
-Silicone soldering mat,Part,1,0.87,0.87,https://mobile.yangkeduo.com/goods.html?goods_id=973816237825,Pinduoduo,Tool,"S-120, 34 x 23cm",
-Level shifter module TXS0108E,Part,1,0.68,0.68,https://mobile.yangkeduo.com/goods.html?goods_id=1041916151759,Pinduoduo,Tool. For flashing the bootloader over SWD,"8 channel, bidirectional, 1.8V to 3.3V",
-Pinduoduo GST,Tax or fee,1,3.35,3.35,,Pinduoduo,9%,,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Spec,LCSC #
+Capacitor 100nF 0603,Part,100,0.0044,0.44,https://www.lcsc.com/product-detail/C14663.html,LCSC,Grant,"C1-C74, C82. 75 needed",CC0603KRX7R9BB104,C14663
+Capacitor 10uF 0603,Part,20,0.0101,0.20,https://www.lcsc.com/product-detail/C85713.html,LCSC,Grant,C75-C77. 3 needed,CL10A106MP8NNNC,C85713
+Capacitor 12pF 0402,Part,100,0.0019,0.19,https://www.lcsc.com/product-detail/C1547.html,LCSC,Grant,"C78, C79. 2 needed",0402CG120J500NT,C1547
+Capacitor 4.7uF 0603,Part,10,0.0136,0.14,https://www.lcsc.com/product-detail/C19666.html,LCSC,Grant,"C80, C81, C83. 3 needed",CL10A475KO8NNNC,C19666
+Diode 1N4148W,Part,100,0.0123,1.23,https://www.lcsc.com/product-detail/C81598.html,LCSC,Grant,D1-D74. 74 needed,1N4148W,C81598
+Schottky diode B5819W,Part,50,0.018,0.90,https://www.lcsc.com/product-detail/C2943878.html,LCSC,Grant,D100. 1 needed,B5819W,C2943878
+RGB LED SK6812MINI-E,Part,75,0.0654,4.91,https://www.lcsc.com/product-detail/C5149201.html,LCSC,Grant,LED1-LED74. 74 needed,SK6812MINI-E,C5149201
+P-channel MOSFET DMG2305UX-7,Part,5,0.2063,1.03,https://www.lcsc.com/product-detail/C150470.html,LCSC,Grant,Q1. 1 needed,DMG2305UX-7,C150470
+P-channel MOSFET AO3401A,Part,5,0.0795,0.40,https://www.lcsc.com/product-detail/C15127.html,LCSC,Grant,"Q2, Q4. 2 needed",AO3401A,C15127
+N-channel MOSFET 2N7002,Part,50,0.0153,0.77,https://www.lcsc.com/product-detail/C8545.html,LCSC,Grant,Q3. 1 needed,2N7002,C8545
+Resistor 5.1k 0402,Part,100,0.0008,0.08,https://www.lcsc.com/product-detail/C25905.html,LCSC,Grant,"R1, R2. 2 needed",0402WGF5101TCE,C25905
+Resistor 27 ohm 0402,Part,100,0.0013,0.13,https://www.lcsc.com/product-detail/C25100.html,LCSC,Grant,"R3, R4. 2 needed",0402WGF270JTCE,C25100
+Resistor 3.3k 0402,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C25890.html,LCSC,Grant,R5. 1 needed,0402WGF3301TCE,C25890
+Resistor 100k 0402,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C25741.html,LCSC,Grant,R6-R8. 3 needed,0402WGF1003TCE,C25741
+Resistor 1M 0402,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C26083.html,LCSC,Grant,"R10, R15. 2 needed",0402WGF1004TCE,C26083
+Resistor 2M 0402,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C11512.html,LCSC,Grant,R9. 1 needed,0402WGF2004TCE,C11512
+Resistor 4.7k 0402,Part,100,0.0012,0.12,https://www.lcsc.com/product-detail/C25900.html,LCSC,Grant,"R11, R12. 2 needed",0402WGF4701TCE,C25900
+Resistor 10k 0402,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C25744.html,LCSC,Grant,"R13, R14. 2 needed",0402WGF1002TCE,C25744
+USB-C connector,Part,20,0.0739,1.48,https://www.lcsc.com/product-detail/C2765186.html,LCSC,Grant,USB1. 1 needed,TYPE-C 16PIN 2MD(073),C2765186
+USB ESD protection,Part,5,0.1626,0.81,https://www.lcsc.com/product-detail/C7519.html,LCSC,Grant,U2. 1 needed,USBLC6-2SC6,C7519
+Battery charger chip,Part,1,0.7745,0.77,https://www.lcsc.com/product-detail/C424093.html,LCSC,Grant,U3,MCP73831T-2ACI/OT,C424093
+LED level shifter,Part,5,0.1614,0.81,https://www.lcsc.com/product-detail/C473338.html,LCSC,Grant,U4. 1 needed,SN74LV1T125DBVR,C473338
+Crystal 32.768kHz,Part,5,0.2014,1.01,https://www.lcsc.com/product-detail/C99010.html,LCSC,Grant,X1. 1 needed,Q13FC13500003,C99010
+Inductor 10uH 0603,Part,10,0.0441,0.44,https://www.lcsc.com/product-detail/C76798.html,LCSC,Grant,L1. 1 needed,MLZ1608M100WT000,C76798
+Battery connector (JST PH 2 pin),Part,10,0.0472,0.47,https://www.lcsc.com/product-detail/C54582899.html,LCSC,Grant,CN1. 1 needed,XY-S2B-PH-SM4-TB,C54582899
+Reset button,Part,10,0.051,0.51,https://www.lcsc.com/product-detail/C720477.html,LCSC,Grant,SW100. 1 needed,TS-1088-AR02016,C720477
+Power switch,Part,10,0.0522,0.52,https://www.lcsc.com/product-detail/C431540.html,LCSC,Grant,SW101. 1 needed,MSK12C02,C431540
+Hot swap socket,Part,80,0.0463,3.70,https://www.lcsc.com/product-detail/C49352235.html,LCSC,Grant,SW1-SW74. 74 needed,CPG151101S11-2,C49352235
+LCSC shipping,Shipping,1,2.14,2.14,,LCSC,Grant,,Global Direct Standard Line,
+LCSC discount,Tax or fee,1,-0.46,-0.46,,LCSC,Grant,,Merchandise discount,
+nRF52840 Bluetooth module,Part,1,10.33,10.33,https://www.aliexpress.com/item/1005008876246660.html,AliExpress,Grant,U1,Raytac MDBT50Q-1MV2,
+LiPo battery 2000mAh,Part,1,9.15,9.15,https://www.aliexpress.com/item/1005011878454097.html,AliExpress,Grant,Connects to CN1,"505060, 3.7V, JST PH 2.0mm plug",
+Magnets 3x3mm round,Part,2,1.49,2.98,https://www.aliexpress.com/item/1005012009608730.html,AliExpress,Grant,"24 in the keyboard, 8 for add-on modules. 32 needed",20 pcs per pack,
+Pogo pin connector pair,Part,2,3.75,7.50,https://www.aliexpress.com/item/1005006531774076.html,AliExpress,Grant,"J1, J2. Connects add-on modules","5 pin, 2.54mm pitch, male + female, ears, 150mm wires",
+Heat-set inserts M2,Part,1,1.39,1.39,https://www.aliexpress.com/item/1005003582355741.html,AliExpress,Grant,Case screw posts. 10 needed,"OD 3.5mm, length 4mm, 50 pcs per pack",
+Screws M2 x 6mm,Part,1,0.97,0.97,https://www.aliexpress.com/item/1005008709978631.html,AliExpress,Grant,Hold the PCB to the case. 10 needed,"Pan head, 50 pcs per pack",
+Flux and desoldering braid,Part,1,2.95,2.95,https://www.aliexpress.com/item/1005013630931989.html,AliExpress,Grant,Tool,"NC-559 no-clean, 10cc",
+Solder paste,Part,1,1.97,1.97,https://www.aliexpress.com/item/1005008077374863.html,AliExpress,Grant,Tool. For the pads under U1,"MECHANIC XGSP30, Sn63/Pb37, 183C",
+AliExpress shipping,Shipping,1,1.60,1.60,,AliExpress,Grant,,,
+AliExpress discount,Tax or fee,1,-0.80,-0.80,,AliExpress,Grant,,Extra discounts,
+Custom PCB,PCB,1,30.20,30.20,https://jlcpcb.com,JLCPCB,Grant,Includes 8.30 shipping. Files in Manufacturing/gerbers.zip,"2 layer bare board, 5 pcs",
+MX switches,Part,10,1.166,11.66,https://mobile.yangkeduo.com/goods.html?goods_id=436804490516,Pinduoduo,Grant,SW1-SW74. 74 needed,"Gateron Yellow Pro, 10 pcs per pack",
+Keycap set,Part,1,3.52,3.52,https://mobile.yangkeduo.com/goods.html?goods_id=699785284523,Pinduoduo,Grant,,"PBT, OEM profile, side-printed, misty blue",
+"Stabilizer set, screw-in",Part,1,5.03,5.03,https://mobile.yangkeduo.com/goods.html?goods_id=432897837379,Pinduoduo,Grant,S1-S5,"4x 2u + 1x 6.25u, lubricated",
+Solder wire,Part,1,4.42,4.42,https://mobile.yangkeduo.com/goods.html?goods_id=702783406254,Pinduoduo,Grant,Tool,"Kaina C1, rosin core, 0.6mm, 100g",
+Hot air station,Part,1,11.02,11.02,https://mobile.yangkeduo.com/goods.html?goods_id=680668478685,Pinduoduo,Grant,Tool,"858D+, hot air only, 3 nozzles",
+Silicone soldering mat,Part,1,0.87,0.87,https://mobile.yangkeduo.com/goods.html?goods_id=973816237825,Pinduoduo,Grant,Tool,"S-120, 34 x 23cm",
+Level shifter module TXS0108E,Part,1,0.68,0.68,https://mobile.yangkeduo.com/goods.html?goods_id=1041916151759,Pinduoduo,Grant,Tool. For flashing the bootloader over SWD,"8 channel, bidirectional, 1.8V to 3.3V",
+Pinduoduo GST,Tax or fee,1,3.35,3.35,,Pinduoduo,Grant,9%,,
+Total,,,,132.03,,,,,,
