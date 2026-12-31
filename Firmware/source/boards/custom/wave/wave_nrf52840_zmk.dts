@@ -1,0 +1,162 @@
+/dts-v1/;
+#include <nordic/nrf52840_qiaa.dtsi>
+#include <common/nordic/nrf52840_uf2_boot_mode.dtsi>
+#include <dt-bindings/led/led.h>
+#include <dt-bindings/zmk/matrix_transform.h>
+#include "wave-pinctrl.dtsi"
+#include "wave-layout.dtsi"
+
+/ {
+    model = "Wave";
+    compatible = "custom,wave";
+
+    chosen {
+        zephyr,code-partition = &code_partition;
+        zephyr,sram = &sram0;
+        zephyr,flash = &flash0;
+        zmk,kscan = &kscan0;
+        zmk,physical-layout = &wave_layout;
+        zmk,battery = &vbatt;
+        zmk,underglow = &led_strip;
+    };
+
+    /* Which matrix position each key is, in reading order (74 keys) */
+    default_transform: keymap_transform_0 {
+        compatible = "zmk,matrix-transform";
+        rows = <6>;
+        columns = <14>;
+        map = <
+RC(0,0) RC(0,1) RC(0,2) RC(0,3) RC(0,4) RC(0,5) RC(0,6) RC(0,7) RC(0,8) RC(0,9) RC(0,10) RC(0,11) RC(0,12)
+RC(1,0) RC(1,1) RC(1,2) RC(1,3) RC(1,4) RC(1,5) RC(1,6) RC(1,7) RC(1,8) RC(1,9) RC(1,10) RC(1,11) RC(1,12) RC(1,13)
+RC(2,0) RC(2,1) RC(2,2) RC(2,3) RC(2,4) RC(2,5) RC(2,6) RC(2,7) RC(2,8) RC(2,9) RC(2,10) RC(2,11) RC(2,12) RC(2,13)
+RC(3,0) RC(3,1) RC(3,2) RC(3,3) RC(3,4) RC(3,5) RC(3,6) RC(3,7) RC(3,8) RC(3,9) RC(3,10) RC(3,11) RC(3,12)
+RC(4,0) RC(4,1) RC(4,2) RC(4,3) RC(4,4) RC(4,5) RC(4,6) RC(4,7) RC(4,8) RC(4,9) RC(4,10) RC(4,11)
+RC(5,0) RC(5,1) RC(5,2) RC(5,3) RC(5,4) RC(5,5) RC(5,6) RC(5,7)
+        >;
+    };
+
+    /* Key matrix: diode cathodes face the rows -> col2row */
+    kscan0: kscan {
+        compatible = "zmk,kscan-gpio-matrix";
+        wakeup-source;
+        diode-direction = "col2row";
+
+        row-gpios
+            = <&gpio1 10 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW0
+            , <&gpio1 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW1
+            , <&gpio1 13 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW2
+            , <&gpio1 11 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW3
+            , <&gpio1 12 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW4
+            , <&gpio1 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // ROW5
+            ;
+        col-gpios
+            = <&gpio0 3  GPIO_ACTIVE_HIGH>  // COL1
+            , <&gpio0 19 GPIO_ACTIVE_HIGH>  // COL2
+            , <&gpio0 21 GPIO_ACTIVE_HIGH>  // COL3
+            , <&gpio0 20 GPIO_ACTIVE_HIGH>  // COL4
+            , <&gpio0 22 GPIO_ACTIVE_HIGH>  // COL5
+            , <&gpio0 24 GPIO_ACTIVE_HIGH>  // COL6
+            , <&gpio0 25 GPIO_ACTIVE_HIGH>  // COL7
+            , <&gpio1 2  GPIO_ACTIVE_HIGH>  // COL8
+            , <&gpio0 23 GPIO_ACTIVE_HIGH>  // COL9
+            , <&gpio1 0  GPIO_ACTIVE_HIGH>  // COL10
+            , <&gpio1 5  GPIO_ACTIVE_HIGH>  // COL11
+            , <&gpio1 7  GPIO_ACTIVE_HIGH>  // COL12
+            , <&gpio1 6  GPIO_ACTIVE_HIGH>  // COL13
+            , <&gpio1 4  GPIO_ACTIVE_HIGH>  // COL14
+            ;
+    };
+
+    /* LED_EN (P0.16) high -> Q3 -> Q2 on -> VLED powered */
+    EXT_POWER {
+        compatible = "zmk,ext-power-generic";
+        control-gpios = <&gpio0 16 GPIO_ACTIVE_HIGH>;
+        init-delay-ms = <50>;
+    };
+
+    /* Battery: R10 2M (top) + R9 1M (bottom) into P0.04 = AIN2 */
+    vbatt: vbatt {
+        compatible = "zmk,battery-voltage-divider";
+        io-channels = <&adc 2>;
+        output-ohms = <1000000>;
+        full-ohms = <(2000000 + 1000000)>;
+    };
+};
+
+/* VDDH is fed from VSYS -> high-voltage mode. L1 is REG0's DC/DC inductor. */
+&reg0 {
+    status = "okay";
+};
+
+/* REG1 DC/DC: the MDBT50Q has its own inductor for this stage */
+&reg1 {
+    regulator-initial-mode = <NRF5X_REG_MODE_DCDC>;
+};
+
+&adc {
+    status = "okay";
+};
+
+&gpiote {
+    status = "okay";
+};
+
+&gpio0 {
+    status = "okay";
+};
+
+&gpio1 {
+    status = "okay";
+};
+
+/* 74x SK6812MINI, data via P0.06 -> level shifter U4 */
+&spi3 {
+    compatible = "nordic,nrf-spim";
+    status = "okay";
+    pinctrl-0 = <&spi3_default>;
+    pinctrl-1 = <&spi3_sleep>;
+    pinctrl-names = "default", "sleep";
+
+    led_strip: ws2812@0 {
+        compatible = "worldsemi,ws2812-spi";
+        reg = <0>;
+        spi-max-frequency = <4000000>;
+        chain-length = <74>;
+        spi-one-frame = <0x70>;
+        spi-zero-frame = <0x40>;
+        color-mapping = <LED_COLOR_ID_GREEN LED_COLOR_ID_RED LED_COLOR_ID_BLUE>;
+    };
+};
+
+zephyr_udc0: &usbd {
+    status = "okay";
+};
+
+/* Flash layout for the Adafruit nRF52 (nice!nano) UF2 bootloader */
+&flash0 {
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        sd_partition: partition@0 {
+            reg = <0x00000000 0x00001000>;
+        };
+
+        code_partition: partition@1000 {
+            reg = <0x00001000 0x000d3000>;
+        };
+
+        storage_partition: partition@d4000 {
+            reg = <0x000d4000 0x00020000>;
+        };
+
+        boot_partition: partition@f4000 {
+            reg = <0x000f4000 0x0000c000>;
+        };
+    };
+};
+
+&wave_layout {
+    transform = <&default_transform>;
+};

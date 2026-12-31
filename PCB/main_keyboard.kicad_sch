@@ -2479,311 +2479,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:DMG2305UX-7"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "DMG2305UX-7"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_DIODES_DMG2305UX-7_DMG2305UX-7_C150470.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "DIODES(美台)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "DMG2305UX-7"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C150470"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "MOSFETs"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DMG2305UX-7_0_1"
-				(polyline
-					(pts
-						(xy -1.78 2.29) (xy -1.78 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0) (xy 1.27 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -0.51) (xy -1.27 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.29) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.78) (xy -1.27 1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.78) (xy 1.27 2.54) (xy 3.81 2.54) (xy 3.81 0.76)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -0.25 0.51) (xy -0.25 -0.51) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.78) (xy -1.27 -1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 3.81 -2.54) (xy 3.81 -0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -0.51) (xy 4.57 0.76) (xy 3.05 0.76) (xy 3.81 -0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.57 -0.51) (xy 4.32 -0.51) (xy 3.3 -0.51) (xy 3.05 -0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "easyeda2kicad:FC-13532.768KHZ9PF20PPM"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4871,8 +4566,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
+			(property "Reference" "U4"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4882,7 +4577,7 @@
 				)
 			)
 			(property "Value" "SN74LV1T125DBVR"
-				(at 0 -7.62 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5045,7 +4740,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 8.89 -2.54 180)
 					(length 2.54)
 					(name "Y"
@@ -5661,8 +5356,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 12.7 0)
+			(property "Reference" "U2"
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5672,7 +5367,7 @@
 				)
 			)
 			(property "Value" "USBLC6-2SC6"
-				(at 0 -12.7 0)
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6028,7 +5723,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 7.62 0)
 					(length 5.08)
 					(name "1"
@@ -6046,7 +5741,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 0 0)
 					(length 5.08)
 					(name "2"
@@ -6064,7 +5759,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 -7.62 0)
 					(length 5.08)
 					(name "3"
@@ -6082,7 +5777,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 -7.62 180)
 					(length 5.08)
 					(name "4"
@@ -6100,7 +5795,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 0 180)
 					(length 5.08)
 					(name "5"
@@ -6118,7 +5813,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 7.62 180)
 					(length 5.08)
 					(name "6"
@@ -6843,6 +6538,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "007b4b1d-e7fc-46f0-bfd5-5903a05c6a6d")
+	)
+	(junction
+		(at 20.32 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00ef8e0e-b0ff-4de9-a2a8-23e29ae7b728")
 	)
 	(junction
 		(at 410.21 144.78)
@@ -9407,8 +9108,32 @@
 		(uuid "ffca9b6d-02f8-4b69-ba1b-f3cf9cdead76")
 	)
 	(no_connect
+		(at 194.31 285.75)
+		(uuid "035d6312-ecb6-4304-be28-204b79102f75")
+	)
+	(no_connect
+		(at 194.31 257.81)
+		(uuid "043bd9af-0ad9-4d12-9528-474d988e279c")
+	)
+	(no_connect
 		(at 257.81 292.1)
 		(uuid "1a56d2dc-723a-480e-bd7e-f79f179cbec6")
+	)
+	(no_connect
+		(at 194.31 265.43)
+		(uuid "2d867b8a-fbab-4d92-88a6-60dc2dd954ca")
+	)
+	(no_connect
+		(at 194.31 298.45)
+		(uuid "38afc718-de60-48de-97a7-a04d8b934e00")
+	)
+	(no_connect
+		(at 194.31 295.91)
+		(uuid "41fbfc76-11c8-4631-8981-b4474098891f")
+	)
+	(no_connect
+		(at 194.31 260.35)
+		(uuid "4f0ab94d-8b0f-42a1-89b4-cbc344771b4c")
 	)
 	(no_connect
 		(at 355.6 308.61)
@@ -9423,16 +9148,44 @@
 		(uuid "5be058de-5dc8-43eb-9ef1-493507314d06")
 	)
 	(no_connect
+		(at 194.31 262.89)
+		(uuid "62a11bbe-0dc3-4871-bd86-fcfb538cc2be")
+	)
+	(no_connect
 		(at 523.24 152.4)
 		(uuid "6dc1a88b-006e-4d71-8657-5bd3f8aa0ee8")
+	)
+	(no_connect
+		(at 194.31 273.05)
+		(uuid "724663fe-4a86-4883-b0ef-bbb6a4851bae")
 	)
 	(no_connect
 		(at 261.62 254)
 		(uuid "80ed061e-c346-45ab-a041-c15c5da6e32c")
 	)
 	(no_connect
+		(at 194.31 290.83)
+		(uuid "a71d2c7e-63a0-459f-9cfd-02ad633f3001")
+	)
+	(no_connect
 		(at 355.6 293.37)
 		(uuid "a7dde2d6-963f-4ef3-8edf-abfd6ec1872f")
+	)
+	(no_connect
+		(at 194.31 280.67)
+		(uuid "c54cd35f-99a6-444f-a39f-b92e707aae19")
+	)
+	(no_connect
+		(at 194.31 306.07)
+		(uuid "d5b868fe-81bc-4e11-bf2f-87143269fb76")
+	)
+	(no_connect
+		(at 194.31 300.99)
+		(uuid "db55dcf6-178c-4122-97e9-ae7badf90247")
+	)
+	(no_connect
+		(at 194.31 267.97)
+		(uuid "ebcdad98-9419-4fc6-9721-a5600c70716f")
 	)
 	(no_connect
 		(at 257.81 238.76)
@@ -10309,6 +10062,16 @@
 			(type default)
 		)
 		(uuid "18cc40d5-29ac-4189-9684-49de6f5ba4bb")
+	)
+	(wire
+		(pts
+			(xy 20.32 251.46) (xy 20.32 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f5f7f0-30b6-46dd-87c9-fa1203df4276")
 	)
 	(wire
 		(pts
@@ -14142,7 +13905,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 247.65) (xy 20.32 252.73)
+			(xy 20.32 247.65) (xy 20.32 251.46)
 		)
 		(stroke
 			(width 0)
@@ -20328,7 +20091,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2M"
 			(at 184.15 281.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23992,122 +23755,6 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:DMG2305UX-7")
-		(at 20.32 256.54 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e5dc0c8-f5b1-4d08-be42-2d8b3d289dc8")
-		(property "Reference" "Q1"
-			(at 20.32 262.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DMG2305UX-7"
-			(at 20.32 265.43 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 7.62 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_DIODES_DMG2305UX-7_DMG2305UX-7_C150470.html"
-			(at 5.08 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 20.32 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "DIODES(美台)"
-			(at 2.54 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DMG2305UX-7"
-			(at 0 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C150470"
-			(at -2.54 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fc951dcf-34b5-48a4-9236-fbba03e54d7e")
-		)
-		(pin "1"
-			(uuid "003a5542-d2bf-4beb-84f6-cae4b9a53af7")
-		)
-		(pin "3"
-			(uuid "7c6cb273-ad6b-4a6f-b67c-61f79e997780")
-		)
-		(instances
-			(project "main_keyboard"
-				(path "/f113ccde-c1ef-4323-883b-5c800bfc82a4"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 471.17 101.6 0)
 		(unit 1)
@@ -26903,7 +26550,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CJ(江苏长电/长晶)"
+		(property "Manufacturer" "JSMSEMI"
 			(at 35.56 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -26925,7 +26572,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C8545"
+		(property "LCSC Part" "C916396"
 			(at 30.48 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -27520,6 +27167,122 @@
 			(project "main_keyboard"
 				(path "/f113ccde-c1ef-4323-883b-5c800bfc82a4"
 					(reference "LED41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:AO3401A")
+		(at 20.32 256.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4531bb66-5485-4aa4-b9ff-7261abf04978")
+		(property "Reference" "Q1"
+			(at 20.32 264.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 20.32 266.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 7.62 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html"
+			(at 5.08 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "AO3401A"
+			(at 20.32 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "AOS"
+			(at 2.54 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 0 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C15127"
+			(at -2.54 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f407fef1-1b77-4dd8-bf39-e2e144034c69")
+		)
+		(pin "1"
+			(uuid "58d46e2f-39ba-4ffc-8346-0789ab0549ed")
+		)
+		(pin "3"
+			(uuid "492294c6-b1ac-483e-9e16-f2b0e8843d9c")
+		)
+		(instances
+			(project "main_keyboard"
+				(path "/f113ccde-c1ef-4323-883b-5c800bfc82a4"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -34566,7 +34329,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 15.24 257.81 0)
+		(at 15.24 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34576,7 +34339,7 @@
 		(dnp no)
 		(uuid "6c8b2337-939f-40ea-8fa1-f7f20ad40b3b")
 		(property "Reference" "#PWR052"
-			(at 15.24 261.62 0)
+			(at 15.24 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34587,7 +34350,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 15.24 254.508 0)
+			(at 15.24 255.778 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34597,7 +34360,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 15.24 257.81 0)
+			(at 15.24 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34608,7 +34371,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 15.24 257.81 0)
+			(at 15.24 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34619,7 +34382,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 15.24 257.81 0)
+			(at 15.24 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34805,7 +34568,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 25.4 257.81 0)
+		(at 25.4 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34815,7 +34578,7 @@
 		(dnp no)
 		(uuid "6deec08c-a9f6-4907-895c-6bd729d52f21")
 		(property "Reference" "#PWR051"
-			(at 25.4 261.62 0)
+			(at 25.4 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34826,7 +34589,7 @@
 			)
 		)
 		(property "Value" "BAT_SW"
-			(at 27.178 254.254 0)
+			(at 27.178 255.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34836,7 +34599,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 257.81 0)
+			(at 25.4 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34847,7 +34610,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 257.81 0)
+			(at 25.4 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34858,7 +34621,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 25.4 257.81 0)
+			(at 25.4 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53566,7 +53329,7 @@
 				)
 			)
 		)
-		(property "Value" "2M"
+		(property "Value" "1M"
 			(at 177.8 285.75 90)
 			(show_name no)
 			(do_not_autoplace no)
