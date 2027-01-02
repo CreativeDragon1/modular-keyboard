@@ -2,6 +2,8 @@
 
 I have made a 74 wireless mechanical keyboard designed from scractch using Onshape, and KiCad. It uses a nRF52840 chip as the main brain for its capability to sleep efficiently when not in use and power efficiency for longer battery life.
 
+![fully assembled keyboard](images/assembled.png)
+
 # Features 
 
 1. 74 keys in a 6 row x 14 column matrix (1 diode per key)
